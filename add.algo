@@ -1,0 +1,27 @@
+var
+
+longueur := 0
+nbMots := 1        // car il y a au moins un mot avant le point
+nbVoyelles := 0
+
+Begin
+    lire la phrase caractère par caractère
+
+    While character ≠ '.'
+        longueur = longueur + 1
+
+    If character = ' ' then
+        nbMots = nbMots + 1
+    EndIf
+
+    If character = {a, e, i, o, u, y, A, E, I, O, U, Y} then
+        nbVoyelles = nbVoyelles + 1
+    EndIf
+
+    Lire caractère suivant
+    EndWhile
+
+    Print "longueur de la phrase = ", longueur
+    Print "nombre de mots = ", nbMots
+    Print "nombre de voyelles = ", nbVoyelles
+End
